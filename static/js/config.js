@@ -4,6 +4,6 @@ window.SITE_CONFIG = {
   links: {
     arxiv: "https://arxiv.org/abs/2611.00293v1",
     github: "https://github.com/vid-gen/seeing_the_unseen_code",
-    huggingface: ""
+    huggingface: "https://huggingface.co/mbao827/seeing_the_unseen"
   }
 };
